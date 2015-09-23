@@ -9,7 +9,7 @@ spartan->LoadJsonDataFormat("Resource/Character/Spartans.json");
 spartan->position = point2f(300.0f, 300.0f);
 spartan->pivot = point2f(0.0f, 0.0f);
 ````````````````
-As you have seen Spartans.json, it is generated from TexturePacker.
+As you have seen, Spartan.png and Spartans.json are generated from TexturePacker.
 
 Next, create tasks to define entity's behavior
 ````````````````
