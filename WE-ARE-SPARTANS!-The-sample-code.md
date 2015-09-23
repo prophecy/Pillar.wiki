@@ -4,7 +4,7 @@ First, create entity
 ````````````````
 // Create spartan image atlas
 WonderPtr<ImageAtlas> spartan = CreateElement<ImageAtlas>();
-spartan->LoadImage("Resource/Character/Spartans.png");)
+spartan->LoadImage("Resource/Character/Spartans.png"));
 spartan->LoadJsonDataFormat("Resource/Character/Spartans.json"); 
 spartan->position = point2f(300.0f, 300.0f);
 spartan->pivot = point2f(0.0f, 0.0f);
