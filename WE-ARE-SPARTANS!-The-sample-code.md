@@ -3,7 +3,7 @@ Let's create spartan!
 First, create entity
 ````````````````
 // Create spartan image atlas
-WonderPtr<ImageAtlas> spartan = CreateElement<ImageAtlas>();
+WonderPtr<ImageAtlas> spartan = CreateElement<ImageAtlasEntity>();
 spartan->LoadImage("Resource/Character/Spartans.png"));
 spartan->LoadJsonDataFormat("Resource/Character/Spartans.json"); 
 spartan->position = point2f(300.0f, 300.0f);
