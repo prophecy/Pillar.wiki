@@ -1,6 +1,6 @@
-Welcome to the ThePillar wiki!
+Welcome to the Pillar wiki!
 
-The pillar is coming soon!
+Pillar is coming soon!
 
 [WE ARE SPARTAN! Sample code](https://github.com/prophecy/ThePillar/wiki/WE-ARE-SPARTANS!-The-sample-code)
 
